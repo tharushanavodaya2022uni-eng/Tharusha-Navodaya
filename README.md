@@ -1,6 +1,5 @@
-# Tharusha-Navodaya
-
-
+<h1 align="center">Hi 👋, I'm Tharusha-Navodaya</h1>
+<h3 align="center">Passionate Networking </h3>
   
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
